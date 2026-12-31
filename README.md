@@ -1,16 +1,16 @@
 # 💙 Olá, eu sou Henry Franz
 <p align="left">
-  Desenvolvedor em formação, apaixonado por aprender e compartilhar conhecimento <br>
- Tenho foco em ser desenvolvedor back end <strong>Java</strong> com <strong>Spring boot</strong>, com o objetivo de transformar cada aprendizado em uma grande passo na minha vida profissional
+  Analista e Desenvolvedor Júnior na Stefanini, com foco em back-end <strong>Java</strong> e <strong>Spring Boot</strong>. <br>
+  Também desenvolvo interfaces em Angular e gosto de compartilhar o que aprendo.
 </p>
 
 ## Sobre mim
 
-- 🖥️ Técnico em Desenvolvimento de Sistemas pela [ETEC Parque da juventude](https://etecparquedajuventude.cps.sp.gov.br/)
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas Na [São Paulo Tech School](https://sptech.school/)
-- 📚 Estudando [Java, Spring Boot](https://github.com/Henrytos/java-studies) para aprofundamento em back end
-- 🧑‍💻 Analista e desenvolvedor de sistemas [Stefanini Brasil](https://www.linkedin.com/company/stefanini-brasil/)
-- ❤️ Tenho um [linkedin](https://www.linkedin.com/in/henry-franz/) e sempre estou postando passos de minha trajetória na programação
+- 🧑‍💻 Analista e Desenvolvedor Júnior na [Stefanini Brasil](https://www.linkedin.com/company/stefanini-brasil/)
+- 🎓 Cursando Análise e Desenvolvimento de Sistemas na [São Paulo Tech School](https://sptech.school/)
+- 🖥️ Técnico em Desenvolvimento de Sistemas pela [ETEC Parque da Juventude](https://etecparquedajuventude.cps.sp.gov.br/)
+- 🚀 Projeto em destaque: [Kore](https://github.com/kore-sptech), com Java 21, RabbitMQ, Terraform e AWS
+- 💬 Compartilho minha trajetória no [LinkedIn](https://www.linkedin.com/in/henry-franz/)
 
 ---
 <!-- <br>
